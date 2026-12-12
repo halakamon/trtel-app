@@ -28,7 +28,11 @@ if [ -f "$ROOT_DIR/.env" ]; then
   set +a
 fi
 
-# Read app version & versionCode from app.json
+# Auto-sync & auto-increment app.json version with the live system & GitHub Releases
+# (Set SKIP_VERSION_BUMP=1 to sync without incrementing +1)
+(cd "$ROOT_DIR" && node "$ROOT_DIR/scripts/bump-ci-version.mjs" --mode local)
+
+# Read updated app version & versionCode from app.json
 APP_VERSION="$(node -e "console.log(require('$ROOT_DIR/app.json').expo.version || '1.0.0')")"
 APP_VERSION_CODE="$(node -e "console.log((require('$ROOT_DIR/app.json').expo.android && require('$ROOT_DIR/app.json').expo.android.versionCode) || 1)")"
 

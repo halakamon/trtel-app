@@ -3,7 +3,7 @@
     "name": "Tarteel",
     "slug": "trtel-app",
     "scheme": "tarteel",
-    "version": "1.0.10",
+    "version": "1.0.20",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "userInterfaceStyle": "automatic",
@@ -22,7 +22,7 @@
     },
     "android": {
       "package": "com.hwaitechnology.tarteel",
-      "versionCode": 10,
+      "versionCode": 20,
       "backgroundColor": "#047464",
       "adaptiveIcon": {
         "backgroundColor": "#047464",
@@ -93,7 +93,7 @@
     "extra": {
       "supportsRTL": true,
       "releasePolicy": {
-        "minVersion": "1.0.10",
+        "minVersion": "1.0.20",
         "forceUpdate": true,
         "releaseNotesAr": "إضافة تسجيل الدخول بالبصمة، استعادة كلمة المرور عبر البريد، تصحيح أصوات المؤذّنين الـ 8، إعادة تصميم أذكاري الخاصة، وتحديث إجباري تلقائي.",
         "releaseNotesEn": "Added biometric login, email password reset, 8 authentic muezzin voices, redesigned Custom Azkar, and mandatory live update enforcement."
